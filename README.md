@@ -1,10 +1,14 @@
 # Red Pen Editor
 
-**A free, local-first editorial judgment skill, npm CLI, and MCP server.** Version 0.2.1. MIT licensed. No hosted service, paywall, telemetry, or provider API key.
+**Red Pen Editor helps you cut unnecessary words and passages from a draft.**
 
-The main question is: **What can be deleted without diminishing the piece's useful meaning, accuracy, or voice?**
+Say the last paragraph of a grant announcement repeats the introduction. It also tells readers when applications close. You can cut the recap and keep the deadline.
 
-This project focuses on substantive cuts: repetitive claims, unnecessary paragraphs, empty introductions, repeated conclusions, and excessive explanations. It does not impose a word-count target or automatically ban stylistic phrases.
+Red Pen Editor looks for repetition and suggests specific cuts. When it applies edits, it checks whether a cut would remove the only mention of a date, number or link. [See what those checks cover](#what-the-guard-can-and-cannot-prove).
+
+Use it with an AI writing assistant or run it on your computer with a local model. The package includes an Agent Skill, a command-line tool and an MCP server.
+
+Version 0.2.1 · MIT license · No telemetry. No subscription or API key required.
 
 ## Three ways to use it
 
